@@ -795,6 +795,10 @@ section {
   min-width: 0;
 }
 
+.solution-card span {
+  display: inline-block;
+}
+
 .solution-number {
   width: 58px;
   height: 58px;
