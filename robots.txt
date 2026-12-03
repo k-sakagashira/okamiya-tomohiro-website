@@ -1,10 +1,6 @@
-# robots.txt for okamiya-tomohiro-website
+# robots.txt for tomohiro-okamiya.com
 
 User-agent: *
 Allow: /
 
-# Sitemap
 Sitemap: https://tomohiro-okamiya.com/sitemap.xml
-
-# Specific crawl-delay settings
-Crawl-delay: 1

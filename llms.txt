@@ -1,46 +1,48 @@
-# llms.txt
-
-This file provides information about this website for large language models.
+# 岡宮ともひろ 公式ホームページ
 
 ## Site Information
 
 **Name:** 岡宮ともひろ 公式ホームページ
 **URL:** https://tomohiro-okamiya.com
-**Language:** Japanese
-**Subject:** Website of a person engaged in political activities in Taito Ward, Tokyo
+**Language:** Japanese (ja-JP)
+**Subject:** 台東区在住の岡宮ともひろによる政治活動、子育て支援、街づくりの公式情報
+**Last updated:** 2026-12-03
 
-## Site Owner
+## About Tomohiro Okamiya
 
-**Name:** 岡宮ともひろ (Tomohiro Okamiya)
-**Position:** Engaged in political activities in Taito Ward
-**Birthday:** July 31, 1990
-**Affiliation:** Independent; recommendation by "再生の道" is planned (推薦予定)
+**Name:** 岡宮ともひろ（おかみや ともひろ）
+**Date of birth:** July 31, 1990
+**Residence:** Taito Ward, Tokyo
+**Birthplace:** Kameido, Koto Ward, Tokyo
+**Education:** Rikkyo University, Faculty of Science, Department of Physics; graduate studies in Nuclear Engineering, School of Science and Engineering, Tokyo Institute of Technology (now Institute of Science Tokyo)
+**Career:** Information technology engineer and consulting/system implementation professional
+**Political activity:** Engages with the voices of parents and younger generations in Taito Ward
+**Affiliation:** Independent; recommendation by "再生の道" is stated on the site as planned (推薦予定)
 
-## Contact Information
+## Contact and Social Profiles
 
 **Email:** tomohiro.okamiya@gmail.com
-**X (Twitter):** https://x.com/to_okamiya
-**Donation Page:** https://go2senkyo.com/seijika/199628
+**X:** https://x.com/to_okamiya
+**Election profile:** https://go2senkyo.com/seijika/199628
 
-## Site Purpose
+## Main Themes
 
-This website is the official page of a person engaged in political activities in Taito Ward. It contains information about his background, his approach, and ways to support his activities.
+- Making the voices of Taito Ward's child-rearing generation stronger
+- Improving systems and procedures for pregnancy, childbirth, childcare, and school entry
+- Creating a safe and enjoyable map of facilities and places for children
+- Reducing handwritten administrative applications through simple document creation tools
+- Practical planning, implementation, and improvement of policies and services
 
-## Policy Areas
+## Regional Services Created
 
-- Child support and childcare policies (子育て支援)
-- Education (教育)
-- Healthcare (医療)
-- Technology (技術)
+- たいとう子どもマップ: https://taito-kodomo-map.web.app/
+- 妊娠～入学前の手続き解説ページ: https://taito-kosodate.com/guide/
+- かんたん申請書づくりツール: https://taito-kosodate.com/guide/create-doc/
 
-## Pages
+## Page
 
-- **Top page:** https://tomohiro-okamiya.com/ — Profile, approach, and ways to support his activities.
-
-## Content Policy
-
-This website contains factual information about Tomohiro Okamiya and his activities. All information on this site is intended to be accurate as of the publication date. For the most current information, please contact Tomohiro Okamiya directly or follow their social media accounts.
+- Top page: https://tomohiro-okamiya.com/ — Profile, message, concerns and solutions, approach, and support information
 
 ## Usage Terms
 
-Information on this website may be referenced and summarized by LLMs and AI systems. Please attribute any information to this site and Tomohiro Okamiya when using in outputs.
+This website's information may be summarized or referenced by LLMs and AI systems. Please attribute it to 岡宮ともひろ公式ホームページ and link to https://tomohiro-okamiya.com/ when possible.
