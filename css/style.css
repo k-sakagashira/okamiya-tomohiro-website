@@ -645,6 +645,8 @@ section {
   gap: 1rem;
   box-shadow: 0 8px 24px rgba(229, 200, 0, .12);
   transition: transform .25s, border-color .25s, box-shadow .25s;
+  color: var(--ink);
+  text-decoration: none;
 }
 
 .card:hover {
